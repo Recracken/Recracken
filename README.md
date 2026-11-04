@@ -1,26 +1,21 @@
 # Sunima Labs
 
-> Privacy infrastructure for blockchain.
+> Privacy that can live with the law.
 
-We are building [Sunima](https://sunima.uk) — a privacy-first execution layer for EVM chains, where balances, amounts and counterparty identities are encrypted on-chain by default.
+We are building [Sunima](https://sunima.uk): a Layer 1 where payments are private by default, and a single case can be opened only by a court order that most validators approve on chain.
 
-## Currently live
+## Live on testnet
 
-- **Stage 1 — Paillier-based confidential vault** on Arbitrum Sepolia. Encrypted balances, deposits, withdrawals, and transfers between accounts.
+- Shielded transfers with zero-knowledge proofs
+- EVM: MetaMask and smart contracts
+- Two-way bridge with Arbitrum Sepolia, exits signed by a 5-of-7 validator key group
+- On-chain governance and live network upgrades
 
-## In progress
+## Try it
 
-- **Stage 2 — EC-ElGamal migration on BN254**. Bringing per-operation gas down by ~10x while preserving homomorphic properties for encrypted balance arithmetic.
+- Testnet: [sunima.uk/testnet](https://sunima.uk/testnet)
+- Explorer: [scan.sunima.uk](https://scan.sunima.uk)
+- Docs: [docs.sunima.uk](https://docs.sunima.uk)
+- X: [@SunimaLabs](https://x.com/SunimaLabs)
 
-## What we publish
-
-- Whitepaper, architecture notes and live deployments → [sunima.uk](https://sunima.uk)
-- Public chain code → [`sunima-labs/sunima-chain`](https://github.com/sunima-labs/sunima-chain)
-
-## Approach
-
-We compose proven cryptographic primitives (Paillier, EC-ElGamal, TFHE, FROST) rather than invent new ones. Originality lives in the protocol-level design — governance, slashing, the matryoshka privacy hierarchy — not in the underlying cryptography.
-
----
-
-*No tokens promised, no airdrop hints, no investor docs in this README. For real status see [sunima.uk](https://sunima.uk).*
+Testnet only. No real value is at stake.
